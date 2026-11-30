@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Copilot app workflow</title>
+  <desc id="desc">Install and sign in, connect a repository, start a session, review and test, and create a pull request.</desc>
+  <rect width="1200" height="330" rx="20" fill="#f3f6fb"/>
+  <text x="42" y="52" font-family="Segoe UI,Arial" font-size="27" font-weight="700" fill="#172b4d">From project folder to reviewed change</text>
+  <g font-family="Segoe UI,Arial" fill="#172b4d">
+    <rect x="35" y="95" width="200" height="145" rx="14" fill="#fff" stroke="#b8c8e0" stroke-width="2"/>
+    <circle cx="65" cy="125" r="18" fill="#2563eb"/><text x="59" y="131" font-size="18" font-weight="700" fill="#fff">1</text>
+    <text x="55" y="171" font-size="20" font-weight="700">Install &amp; sign in</text><text x="55" y="201" font-size="16">Account + Git</text>
+    <rect x="268" y="95" width="200" height="145" rx="14" fill="#fff" stroke="#b8c8e0" stroke-width="2"/>
+    <circle cx="298" cy="125" r="18" fill="#2563eb"/><text x="292" y="131" font-size="18" font-weight="700" fill="#fff">2</text>
+    <text x="288" y="171" font-size="20" font-weight="700">Connect folder</text><text x="288" y="201" font-size="16">or clone a repo</text>
+    <rect x="501" y="95" width="200" height="145" rx="14" fill="#fff" stroke="#b8c8e0" stroke-width="2"/>
+    <circle cx="531" cy="125" r="18" fill="#2563eb"/><text x="525" y="131" font-size="18" font-weight="700" fill="#fff">3</text>
+    <text x="521" y="171" font-size="20" font-weight="700">Start session</text><text x="521" y="201" font-size="16">Choose mode + prompt</text>
+    <rect x="734" y="95" width="200" height="145" rx="14" fill="#fff" stroke="#b8c8e0" stroke-width="2"/>
+    <circle cx="764" cy="125" r="18" fill="#2563eb"/><text x="758" y="131" font-size="18" font-weight="700" fill="#fff">4</text>
+    <text x="754" y="171" font-size="20" font-weight="700">Review &amp; test</text><text x="754" y="201" font-size="16">Inspect the diff</text>
+    <rect x="967" y="95" width="200" height="145" rx="14" fill="#fff" stroke="#b8c8e0" stroke-width="2"/>
+    <circle cx="997" cy="125" r="18" fill="#2563eb"/><text x="991" y="131" font-size="18" font-weight="700" fill="#fff">5</text>
+    <text x="987" y="171" font-size="20" font-weight="700">Create PR</text><text x="987" y="201" font-size="16">If appropriate</text>
+  </g>
+  <g stroke="#6582ae" stroke-width="3" fill="none"><path d="M239 168h23m-8-7 8 7-8 7"/><path d="M472 168h23m-8-7 8 7-8 7"/><path d="M705 168h23m-8-7 8 7-8 7"/><path d="M938 168h23m-8-7 8 7-8 7"/></g>
+  <text x="42" y="292" font-family="Segoe UI,Arial" font-size="17" fill="#526681">Illustration, not an actual app screenshot. Labels and layout may change.</text>
+</svg>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:,">
+  <title>SOW Review Board</title>
+  <link rel="stylesheet" href="/ui/styles.css">
+  <script type="module" src="/ui/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#reviews">Skip to review cards</a>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">FICTIONAL TRAINING BOARD · NOT A REAL APPROVAL RECORD</p>
+      <h1>Statement of Work review</h1>
+      <p id="proposal-meta" class="muted">Loading proposal…</p>
+    </div>
+    <div class="top-actions">
+      <button id="refresh" class="button secondary" type="button">Refresh</button>
+      <button id="reset" class="button secondary" type="button">Reset demo</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary" aria-labelledby="summary-title">
+      <div>
+        <h2 id="summary-title">Review progress</h2>
+        <p id="progress-count" class="progress-count">Loading…</p>
+      </div>
+      <p id="readiness" class="readiness" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="version-panel" aria-labelledby="version-title">
+      <div>
+        <h2 id="version-title">SOW version control</h2>
+        <p>New versions reset every review to Pending. Prior sign-offs do not carry forward.</p>
+      </div>
+      <form id="version-form">
+        <label for="new-version">New version</label>
+        <input id="new-version" name="newVersion" value="v2" pattern="v[1-9][0-9]{0,2}" required maxlength="4">
+        <button class="button secondary" type="submit">Create version and reset reviews</button>
+      </form>
+    </section>
+
+    <div class="section-heading">
+      <h2 id="reviews-title">Required reviews</h2>
+      <p>Demo sign-offs are simulated and are not identity-verified.</p>
+    </div>
+    <section id="reviews" class="review-grid" aria-labelledby="reviews-title" aria-busy="true"></section>
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    <strong>Training example only.</strong> Do not enter real SOW, customer, pricing, legal, or personal data.
+    This local board does not verify reviewer identity, constitute approval, or replace an approved system of record.
+    State is saved in this workspace's <code>.github/extensions/fullscope-sow-signoff/data/review.json</code>.
+  </footer>
+</body>
+</html>
