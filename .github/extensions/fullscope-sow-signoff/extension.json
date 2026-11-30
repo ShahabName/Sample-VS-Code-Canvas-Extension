@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "fullscope-sow-signoff",
+      "displayName": "SOW Review Board",
+      "description": "Tracks simulated review decisions for a fictional statement of work and its versions.",
+      "actions": [
+        {
+          "name": "get_review_board",
+          "description": "Returns the current fictional SOW version, review statuses, notes, and history."
+        },
+        {
+          "name": "update_review_card",
+          "description": "Applies a simulated review action to one card in the fictional SOW board.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "reviewId": { "type": "string", "enum": ["scope", "technical", "pricing", "legal"] },
+              "action": { "type": "string", "enum": ["save_note", "request_changes", "ready_for_rereview", "record_demo_signoff"] },
+              "comment": { "type": "string", "maxLength": 1000 }
+            },
+            "required": ["reviewId", "action"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "create_sow_version",
+          "description": "Creates a higher fictional SOW version and resets all review approvals to pending.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "newVersion": { "type": "string", "pattern": "^v[1-9][0-9]{0,2}$" }
+            },
+            "required": ["newVersion"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "reset_demo_board",
+          "description": "Restores the fictional SOW board to its clearly simulated starting example."
+        }
+      ]
+    }
+  ]
+}

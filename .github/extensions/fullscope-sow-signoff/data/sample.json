@@ -1,0 +1,64 @@
+{
+  "format": "fullscope-sow-signoff",
+  "version": 1,
+  "proposal": {
+    "title": "Customer Portal Implementation",
+    "sowVersion": "v1",
+    "targetDate": "2026-12-18",
+    "updatedAt": "2026-11-30T00:00:00.000Z"
+  },
+  "reviews": [
+    {
+      "id": "scope",
+      "title": "Scope and deliverables",
+      "reviewerRole": "Project Manager",
+      "dueDate": "2026-12-02",
+      "status": "approved",
+      "comment": "Demo only: deliverables and exclusions reviewed.",
+      "history": [
+        {
+          "at": "2026-11-30T00:00:00.000Z",
+          "actor": "Simulated reviewer",
+          "action": "Recorded demo sign-off",
+          "comment": "Deliverables and exclusions reviewed.",
+          "sowVersion": "v1"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Technical approach",
+      "reviewerRole": "Solution Architect",
+      "dueDate": "2026-12-03",
+      "status": "pending",
+      "comment": "",
+      "history": []
+    },
+    {
+      "id": "pricing",
+      "title": "Pricing and assumptions",
+      "reviewerRole": "Commercial Reviewer",
+      "dueDate": "2026-12-04",
+      "status": "changes_requested",
+      "comment": "Demo request: clarify the assumption behind the optional support-hours estimate.",
+      "history": [
+        {
+          "at": "2026-11-30T00:00:00.000Z",
+          "actor": "Simulated reviewer",
+          "action": "Requested changes",
+          "comment": "Clarify the assumption behind the optional support-hours estimate.",
+          "sowVersion": "v1"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Contract terms",
+      "reviewerRole": "Legal Reviewer",
+      "dueDate": "2026-12-05",
+      "status": "pending",
+      "comment": "",
+      "history": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="385" viewBox="0 0 1200 385" role="img" aria-labelledby="title desc">
+  <title id="title">Simple SOW review and sign-off workflow</title>
+  <desc id="desc">The PM shares a versioned SOW, four role-based reviewers review and sign off, and the board tracks progress. A new version returns all approvals to pending.</desc>
+  <rect width="1200" height="385" rx="18" fill="#f3f7fc"/>
+  <text x="44" y="52" font-family="Segoe UI,Arial" font-size="27" font-weight="700" fill="#123052">One SOW. Four reviews. One clear progress count.</text>
+  <g font-family="Segoe UI,Arial" fill="#123052">
+    <rect x="44" y="94" width="250" height="190" rx="16" fill="#fff" stroke="#0078d4" stroke-width="2"/>
+    <text x="68" y="134" font-size="23" font-weight="700">1. PM shares v1</text>
+    <text x="68" y="176" font-size="18">Scope &amp; deliverables</text>
+    <text x="68" y="205" font-size="18">Technical approach</text>
+    <text x="68" y="234" font-size="18">Pricing · Contract terms</text>
+    <rect x="348" y="94" width="252" height="190" rx="16" fill="#fff" stroke="#0078d4" stroke-width="2"/>
+    <text x="372" y="134" font-size="23" font-weight="700">2. Review cards</text>
+    <text x="372" y="176" font-size="18">Pending → Changes</text>
+    <text x="372" y="205" font-size="18">→ Re-review</text>
+    <text x="372" y="234" font-size="18">→ Approved (simulated)</text>
+    <rect x="654" y="94" width="250" height="190" rx="16" fill="#fff" stroke="#0078d4" stroke-width="2"/>
+    <text x="678" y="134" font-size="23" font-weight="700">3. Track readiness</text>
+    <text x="678" y="176" font-size="18">1 of 4 approvals</text>
+    <text x="678" y="205" font-size="18">3 still required</text>
+    <text x="678" y="234" font-size="18">History saved locally</text>
+    <rect x="958" y="94" width="200" height="190" rx="16" fill="#fff" stroke="#a86400" stroke-width="2"/>
+    <text x="980" y="134" font-size="23" font-weight="700">New v2</text>
+    <text x="980" y="176" font-size="18">Resets all four</text>
+    <text x="980" y="205" font-size="18">to Pending</text>
+    <text x="980" y="234" font-size="18">v1 history stays</text>
+  </g>
+  <g stroke="#0078d4" stroke-width="3" fill="#0078d4">
+    <path d="M302 188H338"/><path d="M330 181L340 188L330 195"/>
+    <path d="M608 188H644"/><path d="M636 181L646 188L636 195"/>
+    <path d="M912 188H948"/><path d="M940 181L950 188L940 195"/>
+  </g>
+  <text x="44" y="335" font-family="Segoe UI,Arial" font-size="18" fill="#3c536b">Tutorial simulation only—not authenticated sign-off, legal approval, or a submission gate.</text>
+</svg>
